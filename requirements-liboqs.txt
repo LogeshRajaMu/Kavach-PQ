@@ -1,0 +1,4 @@
+# Optional native Open Quantum Safe (liboqs) wrapper.
+# Requires liboqs C shared library compiled or installed on the host.
+# See docs/INDIGENOUS_CIPHER_SDK.md and https://github.com/open-quantum-safe/liboqs-python
+liboqs-python>=0.10.0

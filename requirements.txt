@@ -1,0 +1,9 @@
+simpy>=4.1.0
+networkx>=3.2
+cryptography>=42.0.0
+kyber-py>=1.1.0
+dilithium-py>=1.4.0
+pandas>=2.2.0
+plotly>=5.20.0
+streamlit>=1.38.0
+pytest>=8.0.0

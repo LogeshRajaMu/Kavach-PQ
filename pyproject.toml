@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kavach-pq"
+version = "0.3.0"
+description = "TRL-3 Quantum-Safe Key Management & Tactical Network Migration Simulator"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [
+  { name = "Logesh Raja Mu", email = "mulogeshraja@gmail.com" }
+]
+keywords = ["post-quantum-cryptography", "simpy", "network-simulation", "tactical-networks", "pqc", "fips-203", "fips-204"]
+dependencies = [
+  "simpy>=4.1.0",
+  "networkx>=3.2",
+  "cryptography>=42.0.0",
+  "kyber-py>=1.1.0",
+  "dilithium-py>=1.4.0",
+  "pandas>=2.2.0",
+  "plotly>=5.20.0",
+  "streamlit>=1.38.0",
+]
+
+[project.optional-dependencies]
+oqs = ["liboqs-python>=0.10.0"]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+kavach-pq = "kavach_pq.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
